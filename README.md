@@ -6,8 +6,8 @@ Flutter Course Dashboard App
 ---
 
 ## Student Information
-- Name: Muhammad Farrukh Iqbal
-- Student ID: SE221005
+- Name: Muhammad Zeeshan
+- Student ID: SE221066
 
 ---
 
@@ -100,5 +100,5 @@ This Flutter application is a multi-screen authentication system with a course d
 ---
 
 ## Author
-Muhammad Farrukh Iqbal
+Muhammad Zeeshan
 
